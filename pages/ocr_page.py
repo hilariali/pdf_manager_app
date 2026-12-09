@@ -184,3 +184,5 @@ def _render_searchable_pdf_tool(ui_components, ocr):
                         result['pdf_filename'],
                         "📥 Download Searchable PDF"
                     )
+                except Exception as e:
+                    st.error(f"❌ Searchable PDF creation failed: {str(e)}")
